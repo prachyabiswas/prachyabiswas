@@ -38,6 +38,12 @@
   <a href="https://github.com/prachyabiswas">
     <img src="https://img.shields.io/badge/GitHub-111?style=flat&logo=github&logoColor=white&labelColor=202020" alt="GitHub" height="24"/>
   </a>
+  <a href="https://huggingface.co/prachya1">
+    <img src="https://img.shields.io/badge/Hugging%20Face-111?style=flat&logo=huggingface&logoColor=FFD21E&labelColor=202020" alt="Hugging Face" height="24"/>
+  </a>
+  <a href="https://prachyabiswas.com/">
+    <img src="https://img.shields.io/badge/Website-111?style=flat&logo=googlechrome&logoColor=4F8CFF&labelColor=202020" alt="Website" height="24"/>
+  </a>
 </p>
 
 <p align="center">
@@ -49,9 +55,9 @@
 ## About Me
 
 - Research Secretary at **ML & AI Research Lab, Bangladesh**
-- Academic Team Member & Problem Setter at **Bangladesh Mathematical Olympiad**
+- Academic Team Member at **Bangladesh Mathematical Olympiad**
 - Secretariat at **IEEE BRAC University Student Branch**
-- Currently exploring agentic AI tooling and shipping full-stack ML projects end to end
+- Currently working on reliable computer vision (**TaraNet**), genomic language model research (**NullCal-gLM**), and evolutionary game theory
 - Reach me via email: [prachya.biswas@g.bracu.ac.bd](mailto:prachya.biswas@g.bracu.ac.bd)
 - [Visit my website](https://prachyabiswas.com/) for full portfolio, achievements, and experience.
 
@@ -60,6 +66,7 @@
 
 ## Honors & Achievements
 
+- **Global Nominee**, **NASA Space Apps Challenge 2026** — Team Agnishikha, project AstraFlame
 - Honored with the **Certificate of Excellence 2026** for Academic Team contributions at **Bangladesh Mathematical Olympiad**
 - Former **Regional Champion** at **Bangladesh Mathematical Olympiad**
 - Finalist, **Bangladesh Blockchain and AI Olympiad (BBAIO)** — AI category
@@ -181,17 +188,18 @@
 
 ## GitHub Stats
 
-<div align="center">
-
+<p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=prachyabiswas&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8AA7FF&text_color=C9D1D9&icon_color=6E84D5&border_radius=12"
-    height="170"
+    height="195"
     alt="GitHub Stats"
   />
-
-</div>
-
-<br/>
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=prachyabiswas&layout=donut&langs_count=6&hide_border=true&bg_color=0D1117&title_color=8AA7FF&text_color=C9D1D9&border_radius=12"
+    height="195"
+    alt="Most Used Languages"
+  />
+</p>
 
 <p align="center">
   <img
@@ -209,13 +217,29 @@
 
 | Project | Description |
 |---|---|
-| [**Ignis μ — NASA Space Apps 2026**](https://github.com/prachyabiswas/NASA-Space-Apps-2026) | Microgravity fire-safety AI for **NASA Space Apps Challenge 2026** — built a verified 850-run dataset from NASA ISS combustion experiments and trained five explainable ML models with source-traceable predictions |
+| [**AstraFlame — NASA Space Apps 2026**](https://github.com/prachyabiswas/NASA-Space-Apps-2026) | Microgravity fire-safety AI for the **NASA Space Apps Challenge 2026** (Team Agnishikha, **Global Nominee**) — a verified 850-record dataset from 9 ISS/Cygnus combustion investigations and five trained models, with every prediction traceable to its NASA source · [Live demo](https://nasa-space-apps-2026-five.vercel.app/) |
+| [**TaraNet**](https://github.com/prachyabiswas/taranet-waste-recognition) | Waste classification that knows when it does not know — taxonomy-aware, open-set and calibrated, giving **ACCEPT / REVIEW / REJECT** decisions; trained on 37,595 images from three public datasets and tested on two unseen ones · [Live demo](https://huggingface.co/spaces/prachya1/TaraNet) |
+| [**NullCal-gLM — IMLO 2026**](https://github.com/prachyabiswas/IMLO-2026) | Research for the **International Machine Learning Olympiad 2026** — measures how much of a genomic language model's variant score comes from nucleotide composition alone (HyenaDNA, Caduceus-PS; 29,404 SNVs) and tests a training-free null calibration |
 | [**MediSense BD**](https://github.com/prachyabiswas/MediSense-BD) | National health / epidemic forecasting platform — implemented the **TRACE** prediction model as the team's data scientist |
 | [**Vangari AI**](https://github.com/prachyabiswas/Vangari-AI) | AI-powered waste marketplace for **IDSOL 2026** — vision-based material classification, geo-dispatch, and fair-payout pricing |
-| [**Loan Prediction using ML**](https://github.com/prachyabiswas/Loan-Prediction-using-Machine-Learning) | Loan approval prediction using classic ML algorithms, with full EDA and model comparison |
 | [**Potato Disease Classification**](https://github.com/prachyabiswas/DISEASE-CLASSIFICATION) | Image classification pipeline using **CNNs**, with data augmentation and model evaluation |
-| [**Java → Python Guide**](https://github.com/prachyabiswas/Java-to-Python-Guide) | A side-by-side Java ↔ Python code-equivalence reference, written while transitioning into Python for ML/data science |
+| [**Loan Prediction using ML**](https://github.com/prachyabiswas/Loan-Prediction-using-Machine-Learning) | Loan approval prediction using classic ML algorithms, with full EDA and model comparison |
+
+</div>
+
+---
+
+## Learning Repositories
+
+<div align="center">
+
+| Repository | What it covers |
+|---|---|
+| [**Agentic AI From Scratch**](https://github.com/prachyabiswas/Agentic-AI-From-Scratch) | Generative AI, RAG and agentic AI with LangChain, built up from the basics — notes plus working code for every concept |
+| [**Computational Biology Meets Cells**](https://github.com/prachyabiswas/Computational-Biology-Meets-Cells) | Module-by-module notes on bioinformatics and single-cell analysis — Linux, CeleScope, R, Seurat, CellChat, Monocle, sequence alignment and multi-omics |
+| [**Evolutionary Game Theory From Scratch**](https://github.com/prachyabiswas/Evolutionary-Game-Theory-From-Scratch) | From differential equations to replicator dynamics, finite populations and games on networks — step-by-step derivations paired with Python simulations, built toward original research |
 | [**Google Antigravity Tutorial**](https://github.com/prachyabiswas/Google-Antigravity-Tutorial) | Beginner-to-advanced guide to Google's agent-first AI coding IDE |
+| [**Java → Python Guide**](https://github.com/prachyabiswas/Java-to-Python-Guide) | A side-by-side Java ↔ Python code-equivalence reference, written while transitioning into Python for ML/data science |
 
 </div>
 
