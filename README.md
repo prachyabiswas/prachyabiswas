@@ -191,12 +191,12 @@
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=prachyabiswas&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8AA7FF&text_color=C9D1D9&icon_color=6E84D5&border_radius=12"
-    height="195"
+    width="62%"
     alt="GitHub Stats"
   />
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=prachyabiswas&layout=donut&langs_count=6&hide_border=true&bg_color=0D1117&title_color=8AA7FF&text_color=C9D1D9&border_radius=12"
-    height="195"
+    width="36.5%"
     alt="Most Used Languages"
   />
 </p>
